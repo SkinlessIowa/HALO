@@ -58,7 +58,7 @@ const projetosData = {
         {
             id: 'vector7',
             titulo: 'Símbolo Vetor Silhueta',
-            descricao: 'Silhueta de personageem de videogame para o Navega Arcade, projeto de interface de emulador web de fliperama',
+            descricao: 'Silhueta de personagem de videogame para o Navega Arcade, projeto de interface de emulador web de fliperama',
             imagem: 'mídia/vetores/Frame 1(3).png',
             categoria: 'Vetor',
             ano: '2025',
@@ -284,8 +284,6 @@ function initPortfolio() {
     verificarScroll();
     initNavigation();
     initSubtitleAnimation();
-    initAboutSection();
-    initPortraitAnimation();
     initModalSystem();
     initContactForm();
     initScrollAnimations();
@@ -330,65 +328,6 @@ function initNavigation() {
     window.addEventListener('scroll', () => {
         document.querySelector('.main-nav')?.classList.toggle('scrolled', window.scrollY > 50);
     });
-}
-
-// ========== ABOUT SECTION ==========
-function initAboutSection() {
-    initFloatingElements();
-}
-
-function initFloatingElements() {
-    const elements = document.querySelectorAll('.floating-element');
-    elements.forEach((el, index) => {
-        const duration = 8 + Math.random() * 4;
-        const delay = Math.random() * 3;
-        el.style.animation = `floatElement ${duration}s ease-in-out ${delay}s infinite`;
-    });
-}
-
-// ========== ANIMAÇÃO DE RETRATO ==========
-function initPortraitAnimation() {
-    const container = document.querySelector('.portrait-animation-container');
-    if (!container) return;
-    
-    const portraitItems = container.querySelectorAll('.portrait-item');
-    const indicatorDots = container.querySelectorAll('.indicator-dot');
-    let currentIndex = 0;
-    let autoInterval = null;
-    
-    function switchPortrait(targetIndex) {
-        portraitItems.forEach(item => item.classList.remove('active'));
-        indicatorDots.forEach(dot => dot.classList.remove('active'));
-        
-        portraitItems[targetIndex].classList.add('active');
-        indicatorDots[targetIndex].classList.add('active');
-        currentIndex = targetIndex;
-    }
-    
-    indicatorDots.forEach((dot, index) => {
-        dot.addEventListener('click', () => {
-            switchPortrait(index);
-            resetAutoSwitch();
-        });
-    });
-    
-    function startAutoSwitch() {
-        if (autoInterval) clearInterval(autoInterval);
-        autoInterval = setInterval(() => {
-            const nextIndex = (currentIndex + 1) % portraitItems.length;
-            switchPortrait(nextIndex);
-        }, 5000);
-    }
-    
-    function resetAutoSwitch() {
-        if (autoInterval) {
-            clearInterval(autoInterval);
-            startAutoSwitch();
-        }
-    }
-    
-    startAutoSwitch();
-    switchPortrait(0);
 }
 
 // ========== ANIMAÇÃO DO SUBTÍTULO ==========
