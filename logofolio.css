@@ -104,6 +104,20 @@
     transition: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
+.logofolio-img2 {
+    width: auto;
+    height: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.15));
+    transition: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+    /* Posição inicial: ligeiramente na diagonal */
+    transform: 
+        rotate(-5deg)
+        scale(0.95);
+    transition: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
 /* Animação de entrada suave */
 .logofolio-item {
     animation: logoEntrance 0.8s ease-out forwards;
@@ -127,7 +141,7 @@
 
 /* ========== EFEITO HOVER SIMPLES E ELEGANTE ========== */
 
-.logofolio-item:hover .logofolio-img {
+.logofolio-item:hover .logofolio-img, .logofolio-item:hover .logofolio-img2 {
         transform: 
         rotate(2deg);
     z-index: 10;
