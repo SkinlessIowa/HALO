@@ -63,6 +63,15 @@ const projetosData = {
             categoria: 'Vetor',
             ano: '2025',
             ferramentas: 'Figma'
+        },
+        {
+            id: 'vector8',
+            titulo: 'Amélia Mascote',
+            descricao: 'Comissão Personagem personalizada, coleções tematizadas em estações do ano e datas comemorativas',
+            imagem: 'mídia/vetores/Amélia_Coleção Primavera.png',
+            categoria: 'Vetor',
+            ano: '2026',
+            ferramentas: 'Adobe Illustrator'
         }
     ],
 };
