@@ -72,6 +72,24 @@ const projetosData = {
             categoria: 'Vetor',
             ano: '2026',
             ferramentas: 'Adobe Illustrator'
+        },
+        {
+            id: 'vector9',
+            titulo: 'Rika Mascote - Universitário',
+            descricao: 'Versão base da minha mascote que fiz para o concurso da Universidade Federal de Rondonópolis(UFR). Infelizmente as finalistas foram duas imagens geradas por IA, onde o próprio edital do curso verdava o uso de IA no material final',
+            imagem: 'mídia/vetores/Mascote da UFR-06.png',
+            categoria: 'Vetor',
+            ano: '2026',
+            ferramentas: 'Adobe Illustrator'
+        },
+        {
+            id: 'vector10',
+            titulo: 'Rika Mascote - Formatura',
+            descricao: 'Essa é a versão comemorativa de formatura da Rika, onde o edital do concurso deixava livre para os participantes criarem suas próprias versões comemorativas',
+            imagem: 'mídia/vetores/Mascote da UFR-07.png',
+            categoria: 'Vetor',
+            ano: '2026',
+            ferramentas: 'Adobe Illustrator'
         }
     ],
 };
